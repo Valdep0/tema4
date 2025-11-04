@@ -1,0 +1,14 @@
+F:\visual studio\с#\catch\catch\bin\Debug\net8.0\catch.exe
+F:\visual studio\с#\catch\catch\bin\Debug\net8.0\catch.deps.json
+F:\visual studio\с#\catch\catch\bin\Debug\net8.0\catch.runtimeconfig.json
+F:\visual studio\с#\catch\catch\bin\Debug\net8.0\catch.dll
+F:\visual studio\с#\catch\catch\bin\Debug\net8.0\catch.pdb
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.GeneratedMSBuildEditorConfig.editorconfig
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.AssemblyInfoInputs.cache
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.AssemblyInfo.cs
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.csproj.CoreCompileInputs.cache
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.dll
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\refint\catch.dll
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.pdb
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\catch.genruntimeconfig.cache
+F:\visual studio\с#\catch\catch\obj\Debug\net8.0\ref\catch.dll
